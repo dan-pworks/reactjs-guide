@@ -94,7 +94,7 @@ createRoot(document.getElementById("root")!).render(
 );
 ```
 
-`StrictMode` intentionally double-invokes renders and effects **in development** to surface impurity. Keep it on. See [[03 Debugging Playbook]].
+`StrictMode` intentionally double-invokes renders and effects **in development** to surface impurity. Keep it on. See [03 Debugging Playbook](../06%20Guides/03%20Debugging%20Playbook.md).
 
 ## 3. Scripts
 
@@ -126,7 +126,7 @@ The template enables `strict`. Open `tsconfig.app.json` and add the checks that 
 - `verbatimModuleSyntax` forces `import type` for type-only imports.
 - Consider `exactOptionalPropertyTypes` only if your team accepts the extra friction with React props.
 
-Type patterns are in [[04 TypeScript with React]].
+Type patterns are in [04 TypeScript with React](04%20TypeScript%20with%20React.md).
 
 ## 5. Lint and format
 
@@ -208,7 +208,7 @@ Rules that save time:
 - PowerShell 7 supports `&&`; Windows PowerShell 5.1 does not. Run commands on separate lines.
 - Git on Windows: set `git config --global core.autocrlf false` and rely on `.gitattributes`.
 
-Full command translations: [[04 Cross-Platform Command Reference]].
+Full command translations: [04 Cross-Platform Command Reference](../06%20Guides/04%20Cross-Platform%20Command%20Reference.md).
 
 ## 7. Verify the install
 

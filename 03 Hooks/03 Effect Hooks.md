@@ -77,7 +77,7 @@ function useUser(userId: string) {
 }
 ```
 
-This works for simple cases. For production caching, deduplication, retries, and invalidation, use TanStack Query or a framework loader instead of hand-rolled effects. See [[02 State Management and Data Fetching]].
+This works for simple cases. For production caching, deduplication, retries, and invalidation, use TanStack Query or a framework loader instead of hand-rolled effects. See [02 State Management and Data Fetching](../04%20Architecture/02%20State%20Management%20and%20Data%20Fetching.md).
 
 ### Dependency rules
 
@@ -268,7 +268,7 @@ function useInterval(callback: () => void, delay: number | null) {
 
 ## Exercise
 
-Build a `useOnlineStatus` hook using `useEffect` + `navigator.onLine` events, then rewrite it with `useSyncExternalStore` ([[06 Advanced Hooks]]) and compare the code. Add an interval that reads the latest `step` value without restarting when `step` changes, using `useEffectEvent`.
+Build a `useOnlineStatus` hook using `useEffect` + `navigator.onLine` events, then rewrite it with `useSyncExternalStore` ([06 Advanced Hooks](06%20Advanced%20Hooks.md)) and compare the code. Add an interval that reads the latest `step` value without restarting when `step` changes, using `useEffectEvent`.
 
 ## Sources
 

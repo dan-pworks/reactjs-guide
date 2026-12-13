@@ -113,7 +113,7 @@ export function Card({ header, children }: CardProps) {
 </Card>
 ```
 
-Slots keep components open for extension without growing a wall of booleans. See [[01 SOLID in React]].
+Slots keep components open for extension without growing a wall of booleans. See [01 SOLID in React](../04%20Architecture/01%20SOLID%20in%20React.md).
 
 ## Conditional rendering
 
@@ -128,7 +128,7 @@ Slots keep components open for extension without growing a wall of booleans. See
 if (isLoading) return <Spinner />;
 ```
 
-Details and pitfalls: [[02 State Structure, Lists, Keys, and Conditional Rendering]].
+Details and pitfalls: [02 State Structure, Lists, Keys, and Conditional Rendering](../02%20Core%20Concepts/02%20State%20Structure%2C%20Lists%2C%20Keys%2C%20and%20Conditional%20Rendering.md).
 
 ## Lists and keys
 
@@ -151,7 +151,7 @@ During render, a component must:
 - not start network requests, timers, or subscriptions;
 - not read or write `ref.current` (except initialization).
 
-Side effects belong in event handlers or effects. In development, `StrictMode` calls components twice to expose impurity. See [[03 Effect Hooks]].
+Side effects belong in event handlers or effects. In development, `StrictMode` calls components twice to expose impurity. See [03 Effect Hooks](../03%20Hooks/03%20Effect%20Hooks.md).
 
 ## Props spreading
 

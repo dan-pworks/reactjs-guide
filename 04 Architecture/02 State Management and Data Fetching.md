@@ -68,7 +68,7 @@ export async function fetchTasks(signal?: AbortSignal): Promise<Task[]> {
 }
 ```
 
-The cast is fine for a demo. Real API responses are `unknown`; validate them with Zod before they enter the cache. See [[02 Build a Feature End to End]].
+The cast is fine for a demo. Real API responses are `unknown`; validate them with Zod before they enter the cache. See [02 Build a Feature End to End](../06%20Guides/02%20Build%20a%20Feature%20End%20to%20End.md).
 
 ```tsx
 // features/tasks/useTasks.ts
@@ -164,7 +164,7 @@ export function useToggleTask() {
 }
 ```
 
-The UI updates instantly, rolls back on failure, and reconciles with the server afterwards. For form-driven mutations, `useOptimistic` is the built-in alternative. See [[05 Action Hooks]].
+The UI updates instantly, rolls back on failure, and reconciles with the server afterwards. For form-driven mutations, `useOptimistic` is the built-in alternative. See [05 Action Hooks](../03%20Hooks/05%20Action%20Hooks.md).
 
 ## URL state
 

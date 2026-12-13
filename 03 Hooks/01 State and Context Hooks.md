@@ -235,7 +235,7 @@ function UserMenu() {
 | One or two levels of props | Plain props |
 | A single subtree's UI state | `useState` in that subtree |
 
-See [[02 State Management and Data Fetching]].
+See [02 State Management and Data Fetching](../04%20Architecture/02%20State%20Management%20and%20Data%20Fetching.md).
 
 ---
 

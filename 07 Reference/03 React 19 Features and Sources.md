@@ -32,7 +32,7 @@ const [state, formAction, isPending] = useActionState(saveTask, initialState);
 return <form action={formAction}>...</form>;
 ```
 
-Details: [[05 Action Hooks]].
+Details: [05 Action Hooks](../03%20Hooks/05%20Action%20Hooks.md).
 
 ### `use`
 
@@ -42,7 +42,7 @@ Reads a promise or context during render. It is **not** a hook and can be called
 const comments = use(commentsPromise);
 ```
 
-Details: [[06 Advanced Hooks]].
+Details: [06 Advanced Hooks](../03%20Hooks/06%20Advanced%20Hooks.md).
 
 ### `ref` as a prop
 
@@ -73,7 +73,7 @@ React 19 hoists `<title>`, `<meta>`, and `<link>` to `<head>`, deduplicates them
 
 ### Server Components and Server Functions
 
-Server Components render on the server and ship no component code to the client. Server Functions (`"use server"`) let client components call server code. These require a framework (Next.js App Router, React Router framework mode) and are out of scope for the Vite SPA used in this vault. See [[03 Routing, Error Boundaries, Suspense, and Folder Structure]].
+Server Components render on the server and ship no component code to the client. Server Functions (`"use server"`) let client components call server code. These require a framework (Next.js App Router, React Router framework mode) and are out of scope for the Vite SPA used in this vault. See [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md).
 
 ### Removed and deprecated in 19
 
@@ -117,7 +117,7 @@ useEffect(() => {
 }, [roomId]); // theme is intentionally not a dependency
 ```
 
-Call it only from effects or other Effect Events. Do not use it to hide a dependency that should re-run the effect. Details: [[03 Effect Hooks]].
+Call it only from effects or other Effect Events. Do not use it to hide a dependency that should re-run the effect. Details: [03 Effect Hooks](../03%20Hooks/03%20Effect%20Hooks.md).
 
 ### `cacheSignal`
 
@@ -130,7 +130,7 @@ await dedupedFetch(url, { signal: cacheSignal() });
 
 ### Performance Tracks
 
-React 19.2 adds Scheduler and Components tracks to the Chrome DevTools Performance panel, so you can see priority, render work, and blocking next to browser work. See [[03 Performance and React Compiler]].
+React 19.2 adds Scheduler and Components tracks to the Chrome DevTools Performance panel, so you can see priority, render work, and blocking next to browser work. See [03 Performance and React Compiler](../05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ### Partial pre-rendering
 
@@ -217,7 +217,7 @@ Prefer a hydration-safe value first; reach for this only when no server-renderab
 
 ### Trusted Types
 
-React now passes `TrustedHTML`, `TrustedScript`, and `TrustedScriptURL` objects through to the DOM instead of coercing them to strings. This lets a strict CSP with `require-trusted-types-for 'script'` work with React. See [[02 Accessibility and Security]].
+React now passes `TrustedHTML`, `TrustedScript`, and `TrustedScriptURL` objects through to the DOM instead of coercing them to strings. This lets a strict CSP with `require-trusted-types-for 'script'` work with React. See [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
 
 ### Context in Server Components
 

@@ -48,7 +48,7 @@ export function Counter() {
 | **One-way data flow** | Props go down, events go up | Data flow is traceable |
 | **Reconciliation** | React diffs the new tree against the previous one | You can re-render freely; React applies the minimum changes |
 
-Reconciliation is why list `key` props matter and why mutating state in place breaks updates. See [[02 State Structure, Lists, Keys, and Conditional Rendering]].
+Reconciliation is why list `key` props matter and why mutating state in place breaks updates. See [02 State Structure, Lists, Keys, and Conditional Rendering](../02%20Core%20Concepts/02%20State%20Structure%2C%20Lists%2C%20Keys%2C%20and%20Conditional%20Rendering.md).
 
 ## Rendering strategies you will hear about
 
@@ -59,7 +59,7 @@ Reconciliation is why list `key` props matter and why mutating state in place br
 | **SSG** (static site generation) | Build time | Fastest | Next.js static export, Astro |
 | **RSC** (React Server Components) | Server, streamed; no client JS for server components | Fast | Next.js App Router |
 
-For learning React itself, a Vite SPA is the least magical option. Production framework choices are covered in [[03 Routing, Error Boundaries, Suspense, and Folder Structure]].
+For learning React itself, a Vite SPA is the least magical option. Production framework choices are covered in [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md).
 
 ## Thinking in React
 
@@ -89,7 +89,7 @@ Worked example: a searchable product table has `filterText`, `inStockOnly`, and 
 
 ## Exercise
 
-Take a settings page with a profile form, a theme toggle, and a notifications list. Draw the component tree and mark each piece of state as **local**, **lifted**, or **not state**. Compare with [[01 State and One-Way Data Flow]].
+Take a settings page with a profile form, a theme toggle, and a notifications list. Draw the component tree and mark each piece of state as **local**, **lifted**, or **not state**. Compare with [01 State and One-Way Data Flow](../02%20Core%20Concepts/01%20State%20and%20One-Way%20Data%20Flow.md).
 
 ## Sources
 

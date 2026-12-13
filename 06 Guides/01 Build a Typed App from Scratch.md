@@ -1,6 +1,6 @@
 # Build a Typed App from Scratch
 
-A repeatable recipe for going from an empty folder to a typed React app with routing, data fetching, tests, and linting. Commands are given for macOS/Linux shells and Windows PowerShell where they differ. Full translations: [[04 Cross-Platform Command Reference]].
+A repeatable recipe for going from an empty folder to a typed React app with routing, data fetching, tests, and linting. Commands are given for macOS/Linux shells and Windows PowerShell where they differ. Full translations: [04 Cross-Platform Command Reference](04%20Cross-Platform%20Command%20Reference.md).
 
 ## 1. Prerequisites
 
@@ -10,7 +10,7 @@ A repeatable recipe for going from an empty folder to a typed React app with rou
 | npm 11+ | `npm -v` |
 | Git | `git --version` |
 
-If a check fails, see [[02 Setup and Toolchain]].
+If a check fails, see [02 Setup and Toolchain](../01%20Foundations/02%20Setup%20and%20Toolchain.md).
 
 ## 2. Scaffold
 
@@ -73,7 +73,7 @@ npm install -D prettier
 ```
 
 > [!note] The Vite 8 template uses oxlint
-> Enable `jsx-a11y` in `.oxlintrc.json` (see [[02 Setup and Toolchain]]). If your template uses ESLint, also install `eslint-config-prettier` and `eslint-plugin-jsx-a11y`.
+> Enable `jsx-a11y` in `.oxlintrc.json` (see [02 Setup and Toolchain](../01%20Foundations/02%20Setup%20and%20Toolchain.md)). If your template uses ESLint, also install `eslint-config-prettier` and `eslint-plugin-jsx-a11y`.
 
 > [!tip] Pin what matters
 > Commit `package-lock.json`. Use exact versions for React and TypeScript until the team agrees on an upgrade cadence.
@@ -341,7 +341,7 @@ Configure a rewrite so deep links work:
 
 ## Next
 
-Continue with [[02 Build a Feature End to End]] to turn this skeleton into a complete slice. When you need a real user session, add [[05 JWT Authentication and Sessions]].
+Continue with [02 Build a Feature End to End](02%20Build%20a%20Feature%20End%20to%20End.md) to turn this skeleton into a complete slice. When you need a real user session, add [05 JWT Authentication and Sessions](05%20JWT%20Authentication%20and%20Sessions.md).
 
 ## Sources
 

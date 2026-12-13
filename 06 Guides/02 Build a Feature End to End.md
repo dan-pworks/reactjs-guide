@@ -415,7 +415,7 @@ Test the four states before the happy path if time is short — that is where bu
 - [ ] The list is a `<ul>`; each row is an `<li>`.
 - [ ] Focus is not lost when a row is removed or updated.
 
-Details: [[02 Accessibility and Security]].
+Details: [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
 
 ## Step 10 — Performance check
 
@@ -425,7 +425,7 @@ Details: [[02 Accessibility and Security]].
 - [ ] The list is virtualized above ~200 rows.
 - [ ] Bundle impact of new dependencies is known.
 
-Details: [[03 Performance and React Compiler]].
+Details: [03 Performance and React Compiler](../05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ## Review checklist
 
@@ -450,7 +450,7 @@ Implement editing a task title inline. It must:
 5. Be keyboard accessible (Enter saves, Escape cancels).
 6. Have a component test for the failure path.
 
-Next in the series: add a real user session with [[05 JWT Authentication and Sessions]].
+Next in the series: add a real user session with [05 JWT Authentication and Sessions](05%20JWT%20Authentication%20and%20Sessions.md).
 
 ## Sources
 

@@ -159,7 +159,7 @@ export function useRequest<T>(url: string): RequestState<T> {
 }
 ```
 
-This is a teaching hook, not a production data layer. It has no cache, deduplication, retries, or invalidation. Use TanStack Query for real apps. See [[02 State Management and Data Fetching]].
+This is a teaching hook, not a production data layer. It has no cache, deduplication, retries, or invalidation. Use TanStack Query for real apps. See [02 State Management and Data Fetching](../04%20Architecture/02%20State%20Management%20and%20Data%20Fetching.md).
 
 ## Composing hooks
 

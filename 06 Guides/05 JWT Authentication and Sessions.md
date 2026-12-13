@@ -1,6 +1,6 @@
 # JWT Authentication and Sessions
 
-This is the third worked example in the vault, after [[01 Build a Typed App from Scratch]] and [[02 Build a Feature End to End]]. The first two build the app and its data layer; this one adds the piece every real app eventually needs — **a user session** — without turning one stolen token into a week of impersonation.
+This is the third worked example in the vault, after [01 Build a Typed App from Scratch](01%20Build%20a%20Typed%20App%20from%20Scratch.md) and [02 Build a Feature End to End](02%20Build%20a%20Feature%20End%20to%20End.md). The first two build the app and its data layer; this one adds the piece every real app eventually needs — **a user session** — without turning one stolen token into a week of impersonation.
 
 The source video, [Stop Storing JWTs in localStorage](https://www.youtube.com/watch?v=7Nn7q5G11jk) by Time To Program, tells a small, believable story: a token saved with `localStorage.setItem` is read by one line of injected JavaScript and sent to an attacker's server. The fix is not "hide the token better". It is to put the durable credential where JavaScript cannot read it, keep the short-lived one in memory, and then handle the two problems that remain — CSRF and CORS misconfiguration — explicitly.
 
@@ -107,7 +107,7 @@ The access token is never persisted, so a page reload loses it. On startup the a
 
 ## Build the React layer
 
-The files are feature-first, matching [[03 Routing, Error Boundaries, Suspense, and Folder Structure]]: `features/auth/` owns the types, the API calls, the provider, and the guard.
+The files are feature-first, matching [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md): `features/auth/` owns the types, the API calls, the provider, and the guard.
 
 ```text
 src/features/auth/
@@ -120,7 +120,7 @@ src/features/auth/
 
 ### 1. Types and API calls
 
-Responses cross a trust boundary, so validate them with a schema, as in [[02 Build a Feature End to End]].
+Responses cross a trust boundary, so validate them with a schema, as in [02 Build a Feature End to End](02%20Build%20a%20Feature%20End%20to%20End.md).
 
 ```ts
 // src/features/auth/types.ts
@@ -310,7 +310,7 @@ Points worth pausing on:
 
 ### 3. Route guard and login page
 
-React Router v8 is covered in [[03 Routing, Error Boundaries, Suspense, and Folder Structure]]. A layout route keeps the guard in one place.
+React Router v8 is covered in [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md). A layout route keeps the guard in one place.
 
 ```tsx
 // src/features/auth/RequireAuth.tsx
@@ -395,7 +395,7 @@ export function LoginPage() {
 }
 ```
 
-The form follows [[02 Accessibility and Security]]: a real `<button>`, a `<label htmlFor>`, `useId` for stable ids, and an error announced with `role="alert"`. While `status` is `"loading"`, the guard shows a status message instead of flashing the login page on every reload.
+The form follows [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md): a real `<button>`, a `<label htmlFor>`, `useId` for stable ids, and an error announced with `role="alert"`. While `status` is `"loading"`, the guard shows a status message instead of flashing the login page on every reload.
 
 ## Server contract
 
@@ -504,8 +504,8 @@ app.post("/auth/logout", async (req: Request, res: Response) => {
 ### XSS
 
 - Keep rendering text through `{}`. React escapes it. The escape hatches are `dangerouslySetInnerHTML`, untrusted `href` values, `eval`/`new Function`, and third-party scripts.
-- Sanitize any HTML you render, on the server and again on the client. See the DOMPurify pattern in [[02 Accessibility and Security]].
-- Ship a Content Security Policy (`helmet()` is a good start) and consider Trusted Types; React 19.3 passes Trusted Types through to the DOM. Details in [[03 React 19 Features and Sources]].
+- Sanitize any HTML you render, on the server and again on the client. See the DOMPurify pattern in [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
+- Ship a Content Security Policy (`helmet()` is a good start) and consider Trusted Types; React 19.3 passes Trusted Types through to the DOM. Details in [03 React 19 Features and Sources](../07%20Reference/03%20React%2019%20Features%20and%20Sources.md).
 - Keep dependencies current and lockfiles committed. The September 2025 npm supply-chain worm reached widely used packages — `chalk` alone had roughly 300 million weekly downloads — so `npm install` can add code that runs in your page. Run `npm audit` and review what you add.
 - `HttpOnly` means a compromised script cannot *steal* the refresh token, but it can still *use* the session while the tab is open. Preventing XSS is what closes that gap.
 

@@ -160,7 +160,7 @@ export function CreateTaskForm() {
 }
 ```
 
-Details: [[05 Action Hooks]].
+Details: [05 Action Hooks](../03%20Hooks/05%20Action%20Hooks.md).
 
 ## Validation
 
@@ -201,7 +201,7 @@ Keep error messages next to the field and announce them:
 - [ ] Focus moves to the first invalid field after a failed submit.
 - [ ] Disabled buttons still explain *why* they are disabled when relevant.
 
-See [[02 Accessibility and Security]].
+See [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
 
 ## Common mistakes
 

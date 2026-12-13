@@ -165,14 +165,14 @@ const data = use(promise);
 
 ## Related
 
-- Rules and mental model: [[00 Hooks Overview and Rules]]
-- State and context: [[01 State and Context Hooks]]
-- Refs: [[02 Ref Hooks]]
-- Effects: [[03 Effect Hooks]]
-- Performance: [[04 Performance Hooks]]
-- Actions: [[05 Action Hooks]]
-- Advanced and `use`: [[06 Advanced Hooks]]
-- Custom hooks: [[07 Custom Hooks]]
+- Rules and mental model: [00 Hooks Overview and Rules](../03%20Hooks/00%20Hooks%20Overview%20and%20Rules.md)
+- State and context: [01 State and Context Hooks](../03%20Hooks/01%20State%20and%20Context%20Hooks.md)
+- Refs: [02 Ref Hooks](../03%20Hooks/02%20Ref%20Hooks.md)
+- Effects: [03 Effect Hooks](../03%20Hooks/03%20Effect%20Hooks.md)
+- Performance: [04 Performance Hooks](../03%20Hooks/04%20Performance%20Hooks.md)
+- Actions: [05 Action Hooks](../03%20Hooks/05%20Action%20Hooks.md)
+- Advanced and `use`: [06 Advanced Hooks](../03%20Hooks/06%20Advanced%20Hooks.md)
+- Custom hooks: [07 Custom Hooks](../03%20Hooks/07%20Custom%20Hooks.md)
 
 ## Sources
 

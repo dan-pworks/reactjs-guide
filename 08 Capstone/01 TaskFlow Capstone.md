@@ -38,7 +38,7 @@ flowchart TD
 | `TasksPage` | Composes the above and renders states. |
 | `app/` | Providers, router, layout, error handling. |
 
-Folder shape: see [[03 Routing, Error Boundaries, Suspense, and Folder Structure]].
+Folder shape: see [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md).
 
 ## Data model
 
@@ -152,7 +152,7 @@ Fifteen percent failures are enough to prove your error and rollback paths work.
 - [ ] `npm run typecheck`, `lint`, `test:run`, `build` all pass.
 - [ ] CI runs the four commands.
 
-Reference: [[01 Build a Typed App from Scratch]].
+Reference: [01 Build a Typed App from Scratch](../06%20Guides/01%20Build%20a%20Typed%20App%20from%20Scratch.md).
 
 ### M1 · Read path (days 2–4)
 
@@ -176,7 +176,7 @@ Acceptance: refreshing a filtered URL reproduces the same view, and the error st
 
 Acceptance: killing the network mid-mutation leaves the UI consistent, and the user sees an error.
 
-Reference: [[02 Build a Feature End to End]], [[05 Action Hooks]].
+Reference: [02 Build a Feature End to End](../06%20Guides/02%20Build%20a%20Feature%20End%20to%20End.md), [05 Action Hooks](../03%20Hooks/05%20Action%20Hooks.md).
 
 ### M3 · Navigation and resilience (days 9–10)
 
@@ -197,7 +197,7 @@ Acceptance: an error in the board does not blank the header or navigation.
 - [ ] Visible focus, labelled fields, announced errors.
 - [ ] Axe check with zero violations on `/tasks`.
 
-Reference: [[01 Testing]], [[02 Accessibility and Security]].
+Reference: [01 Testing](../05%20Quality/01%20Testing.md), [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
 
 ### M5 · Performance and ship (days 14–15)
 
@@ -209,7 +209,7 @@ Reference: [[01 Testing]], [[02 Accessibility and Security]].
 - [ ] Deploy with SPA rewrites configured.
 - [ ] README documents setup, commands, and decisions.
 
-Reference: [[03 Performance and React Compiler]].
+Reference: [03 Performance and React Compiler](../05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ## Required behaviours
 
@@ -259,7 +259,7 @@ Only after the definition of done:
 - Add a `browser()`-gated widget that needs `localStorage`.
 - Add optimistic inline editing with `useOptimistic`.
 - Add pagination or virtualization for 10,000 tasks.
-- Add authentication and a real session with [[05 JWT Authentication and Sessions]].
+- Add authentication and a real session with [05 JWT Authentication and Sessions](../06%20Guides/05%20JWT%20Authentication%20and%20Sessions.md).
 
 ## Self-review questions
 

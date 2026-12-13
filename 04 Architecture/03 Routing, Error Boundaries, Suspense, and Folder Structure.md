@@ -93,7 +93,7 @@ export function TaskPage() {
 
 ### Search params
 
-Filters and pagination belong in the URL. See [[02 State Management and Data Fetching]].
+Filters and pagination belong in the URL. See [02 State Management and Data Fetching](02%20State%20Management%20and%20Data%20Fetching.md).
 
 ```tsx
 const [params, setParams] = useSearchParams();
@@ -140,7 +140,7 @@ Static hosts must rewrite unknown paths to `index.html`, or refreshing `/tasks/4
 | File-based routes | Optional framework mode | ✅ |
 | Learning curve | Lower | Higher |
 
-React's own docs recommend a framework for production; this vault uses React Router library mode because it keeps the client model visible. Server Components are covered in [[03 React 19 Features and Sources]].
+React's own docs recommend a framework for production; this vault uses React Router library mode because it keeps the client model visible. Server Components are covered in [03 React 19 Features and Sources](../07%20Reference/03%20React%2019%20Features%20and%20Sources.md).
 
 ## Error boundaries
 

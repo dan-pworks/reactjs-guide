@@ -111,7 +111,7 @@ That is `StrictMode` verifying your cleanup. It is not a production bug. Either:
 - write cleanup that fully undoes setup (correct), or
 - find the effect that should not exist (better).
 
-Do not remove `StrictMode` to hide it. See [[03 Effect Hooks]].
+Do not remove `StrictMode` to hide it. See [03 Effect Hooks](../03%20Hooks/03%20Effect%20Hooks.md).
 
 ### It runs forever
 
@@ -197,7 +197,7 @@ Add an Error Boundary around regions that can fail. It shows the component stack
 
 Error boundaries do **not** catch event handlers, async errors, or server errors. Those need `try`/`catch` and a visible error state.
 
-See [[03 Routing, Error Boundaries, Suspense, and Folder Structure]].
+See [03 Routing, Error Boundaries, Suspense, and Folder Structure](../04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md).
 
 ## React Compiler issues
 

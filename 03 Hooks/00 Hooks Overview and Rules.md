@@ -37,7 +37,7 @@ function Item({ item }: { item: Item }) {
 The hooks lint rule (`react-hooks/rules-of-hooks` in ESLint, `react/rules-of-hooks` in oxlint) catches both. Enable it; do not rely on memory.
 
 > [!note] `use()` is the exception
-> React's `use` API is **not a hook**. It can be called conditionally, after early returns, and inside loops. The Rules of Hooks do not apply to it. See [[06 Advanced Hooks]].
+> React's `use` API is **not a hook**. It can be called conditionally, after early returns, and inside loops. The Rules of Hooks do not apply to it. See [06 Advanced Hooks](06%20Advanced%20Hooks.md).
 
 ## Why call order matters
 
@@ -74,7 +74,7 @@ Rules:
 - List every reactive value you read. The linter is right; do not silence it.
 - Do not put objects/functions in the array if you can move them inside the effect or stabilize them.
 - Dependency arrays must have a constant length.
-- In development, `StrictMode` runs one extra setup+cleanup cycle. Write cleanups that mirror setups. See [[03 Debugging Playbook]].
+- In development, `StrictMode` runs one extra setup+cleanup cycle. Write cleanups that mirror setups. See [03 Debugging Playbook](../06%20Guides/03%20Debugging%20Playbook.md).
 
 ## Purity
 
@@ -88,29 +88,29 @@ Hooks do not suspend the purity rules:
 
 | Hook | Category | One-line purpose | Note |
 |---|---|---|---|
-| `useState` | State | Component memory | [[01 State and Context Hooks]] |
-| `useReducer` | State | State transitions in a pure function | [[01 State and Context Hooks]] |
-| `useContext` | Context | Read a value from the nearest provider | [[01 State and Context Hooks]] |
-| `useRef` | Ref | Mutable value that does not render | [[02 Ref Hooks]] |
-| `useImperativeHandle` | Ref | Expose a custom imperative API to a parent | [[02 Ref Hooks]] |
-| `useEffect` | Effect | Synchronize with an external system after paint | [[03 Effect Hooks]] |
-| `useLayoutEffect` | Effect | Measure/mutate layout before paint | [[03 Effect Hooks]] |
-| `useInsertionEffect` | Effect | Inject styles before layout effects (CSS-in-JS) | [[03 Effect Hooks]] |
-| `useEffectEvent` | Effect | Read latest values without re-running an effect | [[03 Effect Hooks]] |
-| `useMemo` | Performance | Cache an expensive calculation | [[04 Performance Hooks]] |
-| `useCallback` | Performance | Cache a function reference | [[04 Performance Hooks]] |
-| `useTransition` | Performance | Mark updates as non-blocking | [[04 Performance Hooks]] |
-| `useDeferredValue` | Performance | Defer a non-critical value | [[04 Performance Hooks]] |
-| `useActionState` | Action | State for an async form action | [[05 Action Hooks]] |
-| `useOptimistic` | Action | Instant feedback while a mutation runs | [[05 Action Hooks]] |
-| `useFormStatus` | Action | Pending status of the parent form | [[05 Action Hooks]] |
-| `useId` | Other | Unique id for accessibility attributes | [[06 Advanced Hooks]] |
-| `useSyncExternalStore` | Other | Subscribe to an external store | [[06 Advanced Hooks]] |
-| `useDebugValue` | Other | Label a custom hook in DevTools | [[06 Advanced Hooks]] |
-| `use` | API | Read a promise or context | [[06 Advanced Hooks]] |
-| `use*` (yours) | Custom | Reuse stateful logic | [[07 Custom Hooks]] |
+| `useState` | State | Component memory | [01 State and Context Hooks](01%20State%20and%20Context%20Hooks.md) |
+| `useReducer` | State | State transitions in a pure function | [01 State and Context Hooks](01%20State%20and%20Context%20Hooks.md) |
+| `useContext` | Context | Read a value from the nearest provider | [01 State and Context Hooks](01%20State%20and%20Context%20Hooks.md) |
+| `useRef` | Ref | Mutable value that does not render | [02 Ref Hooks](02%20Ref%20Hooks.md) |
+| `useImperativeHandle` | Ref | Expose a custom imperative API to a parent | [02 Ref Hooks](02%20Ref%20Hooks.md) |
+| `useEffect` | Effect | Synchronize with an external system after paint | [03 Effect Hooks](03%20Effect%20Hooks.md) |
+| `useLayoutEffect` | Effect | Measure/mutate layout before paint | [03 Effect Hooks](03%20Effect%20Hooks.md) |
+| `useInsertionEffect` | Effect | Inject styles before layout effects (CSS-in-JS) | [03 Effect Hooks](03%20Effect%20Hooks.md) |
+| `useEffectEvent` | Effect | Read latest values without re-running an effect | [03 Effect Hooks](03%20Effect%20Hooks.md) |
+| `useMemo` | Performance | Cache an expensive calculation | [04 Performance Hooks](04%20Performance%20Hooks.md) |
+| `useCallback` | Performance | Cache a function reference | [04 Performance Hooks](04%20Performance%20Hooks.md) |
+| `useTransition` | Performance | Mark updates as non-blocking | [04 Performance Hooks](04%20Performance%20Hooks.md) |
+| `useDeferredValue` | Performance | Defer a non-critical value | [04 Performance Hooks](04%20Performance%20Hooks.md) |
+| `useActionState` | Action | State for an async form action | [05 Action Hooks](05%20Action%20Hooks.md) |
+| `useOptimistic` | Action | Instant feedback while a mutation runs | [05 Action Hooks](05%20Action%20Hooks.md) |
+| `useFormStatus` | Action | Pending status of the parent form | [05 Action Hooks](05%20Action%20Hooks.md) |
+| `useId` | Other | Unique id for accessibility attributes | [06 Advanced Hooks](06%20Advanced%20Hooks.md) |
+| `useSyncExternalStore` | Other | Subscribe to an external store | [06 Advanced Hooks](06%20Advanced%20Hooks.md) |
+| `useDebugValue` | Other | Label a custom hook in DevTools | [06 Advanced Hooks](06%20Advanced%20Hooks.md) |
+| `use` | API | Read a promise or context | [06 Advanced Hooks](06%20Advanced%20Hooks.md) |
+| `use*` (yours) | Custom | Reuse stateful logic | [07 Custom Hooks](07%20Custom%20Hooks.md) |
 
-Signatures and pitfalls in one table: [[01 Hooks Cheatsheet]].
+Signatures and pitfalls in one table: [01 Hooks Cheatsheet](../07%20Reference/01%20Hooks%20Cheatsheet.md).
 
 ## Decision tree
 
@@ -160,7 +160,7 @@ The full list of anti-patterns: [You Might Not Need an Effect](https://react.dev
 
 ## React Compiler and hooks
 
-React Compiler (1.0) memoizes components and values automatically, but it **assumes the Rules of React**. Impure components, conditional hooks, and mutation of props make the compiler's output wrong. Enable the compiler after the code is clean, not instead of cleaning it. See [[03 Performance and React Compiler]].
+React Compiler (1.0) memoizes components and values automatically, but it **assumes the Rules of React**. Impure components, conditional hooks, and mutation of props make the compiler's output wrong. Enable the compiler after the code is clean, not instead of cleaning it. See [03 Performance and React Compiler](../05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ## Exercise
 

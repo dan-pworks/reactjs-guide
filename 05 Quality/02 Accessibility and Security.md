@@ -203,7 +203,7 @@ function safeHref(value: string): string | undefined {
 
 Do not put API keys in `VITE_` variables and assume they are hidden.
 
-The full pattern — short-lived access token in memory, refresh token in an `HttpOnly; Secure; SameSite` cookie, plus the CSRF and CORS rules — is built step by step in [[05 JWT Authentication and Sessions]].
+The full pattern — short-lived access token in memory, refresh token in an `HttpOnly; Secure; SameSite` cookie, plus the CSRF and CORS rules — is built step by step in [05 JWT Authentication and Sessions](../06%20Guides/05%20JWT%20Authentication%20and%20Sessions.md).
 
 ### Content Security Policy and Trusted Types
 

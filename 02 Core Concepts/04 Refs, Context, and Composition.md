@@ -45,7 +45,7 @@ function useInterval(callback: () => void, delay: number) {
 }
 ```
 
-In React 19 this pattern is usually better expressed with `useEffectEvent`. See [[03 Effect Hooks]].
+In React 19 this pattern is usually better expressed with `useEffectEvent`. See [03 Effect Hooks](../03%20Hooks/03%20Effect%20Hooks.md).
 
 ### Ref callbacks can return cleanup
 
@@ -98,7 +98,7 @@ export function Dialog({ ref, children }: DialogProps) {
 }
 ```
 
-This is rare. Prefer props and state; imperative handles are for focus, media playback, canvas, and third-party widgets. See [[02 Ref Hooks]].
+This is rare. Prefer props and state; imperative handles are for focus, media playback, canvas, and third-party widgets. See [02 Ref Hooks](../03%20Hooks/02%20Ref%20Hooks.md).
 
 ## Context
 
@@ -145,7 +145,7 @@ React 19 allows `<ThemeContext value={...}>` instead of `<ThemeContext.Provider>
 | Server data | TanStack Query / framework loader |
 | A single component's state | `useState` |
 
-Full state decisions: [[02 State Management and Data Fetching]].
+Full state decisions: [02 State Management and Data Fetching](../04%20Architecture/02%20State%20Management%20and%20Data%20Fetching.md).
 
 ## Composition
 
@@ -205,7 +205,7 @@ export function TasksPage() {
 }
 ```
 
-Do not split every component into two. Split when the component mixes concerns that change for different reasons. See [[01 SOLID in React]].
+Do not split every component into two. Split when the component mixes concerns that change for different reasons. See [01 SOLID in React](../04%20Architecture/01%20SOLID%20in%20React.md).
 
 ### Avoid inheritance
 

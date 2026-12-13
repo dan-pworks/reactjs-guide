@@ -133,7 +133,7 @@ type RequestState<T> =
 const [state, setState] = useState<RequestState<Task[]>>({ status: "idle" });
 ```
 
-See [[01 State and One-Way Data Flow]].
+See [01 State and One-Way Data Flow](../02%20Core%20Concepts/01%20State%20and%20One-Way%20Data%20Flow.md).
 
 ### `useReducer`
 
@@ -163,7 +163,7 @@ function reducer(state: State, action: Action): State {
 const [state, dispatch] = useReducer(reducer, { count: 0 });
 ```
 
-The `assertNever` branch makes TypeScript fail the build when you add a new action type without handling it. See [[02 TypeScript Cheatsheet and Glossary]] for the helper.
+The `assertNever` branch makes TypeScript fail the build when you add a new action type without handling it. See [02 TypeScript Cheatsheet and Glossary](../07%20Reference/02%20TypeScript%20Cheatsheet%20and%20Glossary.md) for the helper.
 
 ### `useRef`
 
@@ -184,7 +184,7 @@ export function Input({ ref, ...rest }: InputProps) {
 }
 ```
 
-See [[02 Ref Hooks]].
+See [02 Ref Hooks](../03%20Hooks/02%20Ref%20Hooks.md).
 
 ### `useContext`
 
@@ -199,7 +199,7 @@ export function useTheme(): Theme {
 }
 ```
 
-The runtime guard removes `null` from the type and fails loudly when a provider is missing. See [[04 Refs, Context, and Composition]].
+The runtime guard removes `null` from the type and fails loudly when a provider is missing. See [04 Refs, Context, and Composition](../02%20Core%20Concepts/04%20Refs%2C%20Context%2C%20and%20Composition.md).
 
 ### `useMemo` / `useCallback`
 

@@ -36,7 +36,7 @@ Versions verified against the npm registry and official documentation on **2026-
 | React Compiler | 1.0.0 | Automatic memoization at build time | [react.dev/compiler](https://react.dev/learn/react-compiler) |
 
 > [!warning] Do not start with Create React App
-> CRA is officially sunset. React's own docs recommend a framework (Next.js, React Router, Expo) or a build tool such as Vite. This vault uses **Vite** for learning because it exposes the mechanics with minimal magic; production framework choices are covered in [[03 Routing, Error Boundaries, Suspense, and Folder Structure]].
+> CRA is officially sunset. React's own docs recommend a framework (Next.js, React Router, Expo) or a build tool such as Vite. This vault uses **Vite** for learning because it exposes the mechanics with minimal magic; production framework choices are covered in [03 Routing, Error Boundaries, Suspense, and Folder Structure](04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md).
 
 ## Roadmap
 
@@ -58,14 +58,14 @@ flowchart LR
 | Phase | Outcome: you can… | Notes | Time |
 |---|---|---|---|
 | 0 · Prerequisites | Read and write typed JavaScript confidently | External links above | 1–2 weeks |
-| 1 · Foundations | Scaffold a typed app, write JSX, type props, think in components | [[01 What React Solves]], [[02 Setup and Toolchain]], [[03 JSX, Components, and Props]], [[04 TypeScript with React]] | 1 week |
-| 2 · Core concepts | Manage state, render lists, handle forms, use refs and context | [[01 State and One-Way Data Flow]], [[02 State Structure, Lists, Keys, and Conditional Rendering]], [[03 Events and Forms]], [[04 Refs, Context, and Composition]] | 2 weeks |
-| 3 · Hooks | Choose the right hook, explain its trade-offs, write custom hooks | [[00 Hooks Overview and Rules]], [[01 State and Context Hooks]], [[02 Ref Hooks]], [[03 Effect Hooks]], [[04 Performance Hooks]], [[05 Action Hooks]], [[06 Advanced Hooks]], [[07 Custom Hooks]] | 2–3 weeks |
-| 4 · Architecture | Apply SOLID pragmatically, separate server and client state, structure a feature | [[01 SOLID in React]], [[02 State Management and Data Fetching]], [[03 Routing, Error Boundaries, Suspense, and Folder Structure]] | 2 weeks |
-| 5 · Quality | Test behaviour, meet accessibility basics, measure performance, avoid XSS | [[01 Testing]], [[02 Accessibility and Security]], [[03 Performance and React Compiler]] | 1–2 weeks |
-| 6 · Capstone | Ship a typed, tested, accessible feature-complete app | [[01 TaskFlow Capstone]] | 2–3 weeks |
+| 1 · Foundations | Scaffold a typed app, write JSX, type props, think in components | [01 What React Solves](01%20Foundations/01%20What%20React%20Solves.md), [02 Setup and Toolchain](01%20Foundations/02%20Setup%20and%20Toolchain.md), [03 JSX, Components, and Props](01%20Foundations/03%20JSX%2C%20Components%2C%20and%20Props.md), [04 TypeScript with React](01%20Foundations/04%20TypeScript%20with%20React.md) | 1 week |
+| 2 · Core concepts | Manage state, render lists, handle forms, use refs and context | [01 State and One-Way Data Flow](02%20Core%20Concepts/01%20State%20and%20One-Way%20Data%20Flow.md), [02 State Structure, Lists, Keys, and Conditional Rendering](02%20Core%20Concepts/02%20State%20Structure%2C%20Lists%2C%20Keys%2C%20and%20Conditional%20Rendering.md), [03 Events and Forms](02%20Core%20Concepts/03%20Events%20and%20Forms.md), [04 Refs, Context, and Composition](02%20Core%20Concepts/04%20Refs%2C%20Context%2C%20and%20Composition.md) | 2 weeks |
+| 3 · Hooks | Choose the right hook, explain its trade-offs, write custom hooks | [00 Hooks Overview and Rules](03%20Hooks/00%20Hooks%20Overview%20and%20Rules.md), [01 State and Context Hooks](03%20Hooks/01%20State%20and%20Context%20Hooks.md), [02 Ref Hooks](03%20Hooks/02%20Ref%20Hooks.md), [03 Effect Hooks](03%20Hooks/03%20Effect%20Hooks.md), [04 Performance Hooks](03%20Hooks/04%20Performance%20Hooks.md), [05 Action Hooks](03%20Hooks/05%20Action%20Hooks.md), [06 Advanced Hooks](03%20Hooks/06%20Advanced%20Hooks.md), [07 Custom Hooks](03%20Hooks/07%20Custom%20Hooks.md) | 2–3 weeks |
+| 4 · Architecture | Apply SOLID pragmatically, separate server and client state, structure a feature | [01 SOLID in React](04%20Architecture/01%20SOLID%20in%20React.md), [02 State Management and Data Fetching](04%20Architecture/02%20State%20Management%20and%20Data%20Fetching.md), [03 Routing, Error Boundaries, Suspense, and Folder Structure](04%20Architecture/03%20Routing%2C%20Error%20Boundaries%2C%20Suspense%2C%20and%20Folder%20Structure.md) | 2 weeks |
+| 5 · Quality | Test behaviour, meet accessibility basics, measure performance, avoid XSS | [01 Testing](05%20Quality/01%20Testing.md), [02 Accessibility and Security](05%20Quality/02%20Accessibility%20and%20Security.md), [03 Performance and React Compiler](05%20Quality/03%20Performance%20and%20React%20Compiler.md) | 1–2 weeks |
+| 6 · Capstone | Ship a typed, tested, accessible feature-complete app | [01 TaskFlow Capstone](08%20Capstone/01%20TaskFlow%20Capstone.md) | 2–3 weeks |
 
-Executable guides can be used alongside any phase: [[01 Build a Typed App from Scratch]], [[02 Build a Feature End to End]], [[05 JWT Authentication and Sessions]], [[03 Debugging Playbook]], [[04 Cross-Platform Command Reference]].
+Executable guides can be used alongside any phase: [01 Build a Typed App from Scratch](06%20Guides/01%20Build%20a%20Typed%20App%20from%20Scratch.md), [02 Build a Feature End to End](06%20Guides/02%20Build%20a%20Feature%20End%20to%20End.md), [05 JWT Authentication and Sessions](06%20Guides/05%20JWT%20Authentication%20and%20Sessions.md), [03 Debugging Playbook](06%20Guides/03%20Debugging%20Playbook.md), [04 Cross-Platform Command Reference](06%20Guides/04%20Cross-Platform%20Command%20Reference.md).
 
 ## The React mental model
 
@@ -99,7 +99,7 @@ flowchart LR
 - **Commit** is where React mutates the DOM.
 - **`useLayoutEffect`** runs after commit but before paint; **`useEffect`** runs after paint.
 
-See [[01 State and One-Way Data Flow]] and [[03 Effect Hooks]].
+See [01 State and One-Way Data Flow](02%20Core%20Concepts/01%20State%20and%20One-Way%20Data%20Flow.md) and [03 Effect Hooks](03%20Hooks/03%20Effect%20Hooks.md).
 
 ### 3. Data flows down, events flow up
 
@@ -111,7 +111,7 @@ flowchart TD
   C2 -->|event up| S
 ```
 
-When two components need the same data, move the state to their closest common parent ("lifting state"). When the distance becomes large and the data changes rarely, use context. See [[04 Refs, Context, and Composition]].
+When two components need the same data, move the state to their closest common parent ("lifting state"). When the distance becomes large and the data changes rarely, use context. See [04 Refs, Context, and Composition](02%20Core%20Concepts/04%20Refs%2C%20Context%2C%20and%20Composition.md).
 
 ### 4. State is a snapshot
 
@@ -137,17 +137,17 @@ React 19.3 ships the hooks below. Each has a dedicated section in the linked not
 
 | Category | Hooks | Use for | Note |
 |---|---|---|---|
-| State | `useState`, `useReducer`, `useOptimistic` | Component memory, complex transitions, optimistic UI | [[01 State and Context Hooks]], [[05 Action Hooks]] |
-| Context | `useContext` | Reading shared data without prop drilling | [[01 State and Context Hooks]] |
-| Ref | `useRef`, `useImperativeHandle` | DOM nodes, timers, imperative handles | [[02 Ref Hooks]] |
-| Effect | `useEffect`, `useLayoutEffect`, `useInsertionEffect`, `useEffectEvent` | External systems, measurement, CSS injection, non-reactive effect logic | [[03 Effect Hooks]] |
-| Performance | `useMemo`, `useCallback`, `useTransition`, `useDeferredValue` | Caching, stable references, non-blocking updates | [[04 Performance Hooks]] |
-| Actions | `useActionState`, `useFormStatus` | Form submission state, pending UI | [[05 Action Hooks]] |
-| Other | `useId`, `useSyncExternalStore`, `useDebugValue` | Accessible IDs, external stores, DevTools labels | [[06 Advanced Hooks]] |
-| API (not a hook) | `use` | Reading promises and context, conditionally | [[06 Advanced Hooks]] |
-| Custom | your own `use*` functions | Reusing stateful logic | [[07 Custom Hooks]] |
+| State | `useState`, `useReducer`, `useOptimistic` | Component memory, complex transitions, optimistic UI | [01 State and Context Hooks](03%20Hooks/01%20State%20and%20Context%20Hooks.md), [05 Action Hooks](03%20Hooks/05%20Action%20Hooks.md) |
+| Context | `useContext` | Reading shared data without prop drilling | [01 State and Context Hooks](03%20Hooks/01%20State%20and%20Context%20Hooks.md) |
+| Ref | `useRef`, `useImperativeHandle` | DOM nodes, timers, imperative handles | [02 Ref Hooks](03%20Hooks/02%20Ref%20Hooks.md) |
+| Effect | `useEffect`, `useLayoutEffect`, `useInsertionEffect`, `useEffectEvent` | External systems, measurement, CSS injection, non-reactive effect logic | [03 Effect Hooks](03%20Hooks/03%20Effect%20Hooks.md) |
+| Performance | `useMemo`, `useCallback`, `useTransition`, `useDeferredValue` | Caching, stable references, non-blocking updates | [04 Performance Hooks](03%20Hooks/04%20Performance%20Hooks.md) |
+| Actions | `useActionState`, `useFormStatus` | Form submission state, pending UI | [05 Action Hooks](03%20Hooks/05%20Action%20Hooks.md) |
+| Other | `useId`, `useSyncExternalStore`, `useDebugValue` | Accessible IDs, external stores, DevTools labels | [06 Advanced Hooks](03%20Hooks/06%20Advanced%20Hooks.md) |
+| API (not a hook) | `use` | Reading promises and context, conditionally | [06 Advanced Hooks](03%20Hooks/06%20Advanced%20Hooks.md) |
+| Custom | your own `use*` functions | Reusing stateful logic | [07 Custom Hooks](03%20Hooks/07%20Custom%20Hooks.md) |
 
-Full signatures and pitfalls: [[01 Hooks Cheatsheet]].
+Full signatures and pitfalls: [01 Hooks Cheatsheet](07%20Reference/01%20Hooks%20Cheatsheet.md).
 
 ## Choose the right tool
 
@@ -188,7 +188,7 @@ Full signatures and pitfalls: [[01 Hooks Cheatsheet]].
 | You need referential stability for an effect or memo child | ✅ | ✅ (compiler still helps) |
 | Expensive calculation runs on every keystroke | ✅ with measurement | ✅ |
 
-Do not memoize by default. Measure with React DevTools Profiler first. See [[03 Performance and React Compiler]].
+Do not memoize by default. Measure with React DevTools Profiler first. See [03 Performance and React Compiler](05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ### Where should state live?
 
@@ -203,7 +203,7 @@ Do not memoize by default. Measure with React DevTools Profiler first. See [[03 
 | Form submission | `useActionState` or form library | Create/update forms |
 
 > [!note] The user is not the token
-> The session **user object** can live in context. The credential that proves it must not. Keep a short-lived access token in memory and the refresh token in an `HttpOnly` cookie — see [[05 JWT Authentication and Sessions]].
+> The session **user object** can live in context. The credential that proves it must not. Keep a short-lived access token in memory and the refresh token in an `HttpOnly` cookie — see [05 JWT Authentication and Sessions](06%20Guides/05%20JWT%20Authentication%20and%20Sessions.md).
 
 ## Architecture in one screen
 
@@ -217,7 +217,7 @@ SOLID is object-oriented vocabulary; in React it translates to components, hooks
 | **I**nterface Segregation | Small, purpose-built prop and context types | Passing a whole `User` when only `name` is needed |
 | **D**ependency Inversion | Inject data/services; components do not import `fetch` | Component hard-wired to an API endpoint |
 
-Full treatment with before/after code: [[01 SOLID in React]].
+Full treatment with before/after code: [01 SOLID in React](04%20Architecture/01%20SOLID%20in%20React.md).
 
 Feature-first folder shape:
 
@@ -248,13 +248,13 @@ Before calling a feature done:
 - [ ] Loading, empty, error, and success states all render.
 - [ ] Keyboard navigation and screen-reader names work.
 - [ ] No secret is exposed through a `VITE_` variable.
-- [ ] No long-lived token is stored in `localStorage` or `sessionStorage` — see [[05 JWT Authentication and Sessions]].
+- [ ] No long-lived token is stored in `localStorage` or `sessionStorage` — see [05 JWT Authentication and Sessions](06%20Guides/05%20JWT%20Authentication%20and%20Sessions.md).
 - [ ] The production build succeeds and the bundle is inspected.
 - [ ] You measured before optimizing.
 
 ## Capstone
 
-Build **TaskFlow**: a typed task board with CRUD, filters, optimistic status toggles, routing, tests, and accessibility checks. The brief, milestones, and rubric are in [[01 TaskFlow Capstone]].
+Build **TaskFlow**: a typed task board with CRUD, filters, optimistic status toggles, routing, tests, and accessibility checks. The brief, milestones, and rubric are in [01 TaskFlow Capstone](08%20Capstone/01%20TaskFlow%20Capstone.md).
 
 ## Progress
 
@@ -267,4 +267,4 @@ Build **TaskFlow**: a typed task board with CRUD, filters, optimistic status tog
 
 ## Sources
 
-All links and version claims are collected in [[03 React 19 Features and Sources]]. Primary source for this page: [react.dev Learn](https://react.dev/learn) and [react.dev Reference](https://react.dev/reference/react). Verified 2026-12-09.
+All links and version claims are collected in [03 React 19 Features and Sources](07%20Reference/03%20React%2019%20Features%20and%20Sources.md). Primary source for this page: [react.dev Learn](https://react.dev/learn) and [react.dev Reference](https://react.dev/reference/react). Verified 2026-12-09.

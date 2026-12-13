@@ -49,7 +49,7 @@ For project config, prefer Vite's `.env` files over shell variables:
 VITE_API_URL=http://localhost:3000
 ```
 
-Only `VITE_`-prefixed variables reach the browser, and **they are public**. See [[02 Accessibility and Security]].
+Only `VITE_`-prefixed variables reach the browser, and **they are public**. See [02 Accessibility and Security](../05%20Quality/02%20Accessibility%20and%20Security.md).
 
 ## Processes and ports
 

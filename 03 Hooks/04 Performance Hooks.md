@@ -3,7 +3,7 @@
 Performance work starts with a measurement, not a hook. These four hooks solve specific problems: expensive calculations, unstable references, blocking updates, and lagging UI.
 
 > [!warning] React Compiler changes the default
-> With React Compiler 1.0 enabled, most manual `useMemo` and `useCallback` calls are unnecessary. Keep the hooks for semantics (referential stability you depend on) and for code that is not compiled. Measure before and after. See [[03 Performance and React Compiler]].
+> With React Compiler 1.0 enabled, most manual `useMemo` and `useCallback` calls are unnecessary. Keep the hooks for semantics (referential stability you depend on) and for code that is not compiled. Measure before and after. See [03 Performance and React Compiler](../05%20Quality/03%20Performance%20and%20React%20Compiler.md).
 
 ---
 
@@ -149,7 +149,7 @@ startTransition(async () => {
 });
 ```
 
-For form submissions with result state, prefer `useActionState`, which manages pending and result state together. See [[05 Action Hooks]].
+For form submissions with result state, prefer `useActionState`, which manages pending and result state together. See [05 Action Hooks](05%20Action%20Hooks.md).
 
 ### Use it when
 

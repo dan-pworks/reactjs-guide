@@ -80,7 +80,7 @@ setUser((prev) => ({
 }));
 ```
 
-Deeply nested updates are a signal to flatten the state. See [[02 State Structure, Lists, Keys, and Conditional Rendering]].
+Deeply nested updates are a signal to flatten the state. See [02 State Structure, Lists, Keys, and Conditional Rendering](02%20State%20Structure%2C%20Lists%2C%20Keys%2C%20and%20Conditional%20Rendering.md).
 
 ## Derived values are not state
 
@@ -95,7 +95,7 @@ useEffect(() => setTotal(items.reduce((sum, i) => sum + i.price, 0)), [items]);
 const total = items.reduce((sum, i) => sum + i.price, 0);
 ```
 
-Add `useMemo` only when the computation is measurably expensive. See [[04 Performance Hooks]].
+Add `useMemo` only when the computation is measurably expensive. See [04 Performance Hooks](../03%20Hooks/04%20Performance%20Hooks.md).
 
 ## One-way data flow
 
@@ -149,7 +149,7 @@ const inputRef = useRef<HTMLInputElement>(null);
 <input ref={inputRef} defaultValue="" />;
 ```
 
-See [[03 Events and Forms]].
+See [03 Events and Forms](03%20Events%20and%20Forms.md).
 
 ## Resetting state with `key`
 
